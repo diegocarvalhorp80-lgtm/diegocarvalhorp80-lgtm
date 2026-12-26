@@ -23,3 +23,4 @@
 - `2026-12-18` | Ecossistema EasyData sincronizado | Produtos ativos: 13 | Score Holding: 84/100
 - `2026-12-20` | Ecossistema EasyData sincronizado | Produtos ativos: 13 | Score Holding: 84/100
 - `2026-12-24` | Ecossistema EasyData sincronizado | Produtos ativos: 13 | Score Holding: 84/100
+- `2026-12-26` | Ecossistema EasyData sincronizado | Produtos ativos: 13 | Score Holding: 84/100
